@@ -1,0 +1,56 @@
+{
+  "complete": true,
+  "currency": "USD",
+  "tenders": [
+    {
+      "id": "card-leg",
+      "captured": 6000
+    },
+    {
+      "id": "credit-leg",
+      "captured": 4000
+    }
+  ],
+  "expected": [
+    {
+      "return_id": "return-1",
+      "tender_id": "card-leg",
+      "amount": 2500
+    },
+    {
+      "return_id": "return-1",
+      "tender_id": "credit-leg",
+      "amount": 1500
+    },
+    {
+      "return_id": "return-2",
+      "tender_id": "card-leg",
+      "amount": 2000
+    },
+    {
+      "return_id": "return-2",
+      "tender_id": "credit-leg",
+      "amount": 1000
+    }
+  ],
+  "posted": [
+    {
+      "return_id": "return-1",
+      "tender_id": "card-leg",
+      "amount": 2500,
+      "posting_id": "post-1"
+    },
+    {
+      "return_id": "return-1",
+      "tender_id": "credit-leg",
+      "amount": 1500,
+      "posting_id": "post-2"
+    },
+    {
+      "return_id": "return-2",
+      "tender_id": "card-leg",
+      "amount": 3000,
+      "posting_id": "post-3"
+    }
+  ]
+}
