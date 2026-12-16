@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "batch": "demo-store-lane-03",
+  "cutoff": 42,
+  "sources": {
+    "journal": {
+      "batch": "demo-store-lane-03",
+      "cutoff": 42,
+      "complete": true,
+      "rows": [
+        {
+          "sale_id": "offline-041",
+          "cents": 4800,
+          "items": [
+            {
+              "sku": "TOTE",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "sale_id": "offline-042",
+          "cents": 2500,
+          "items": [
+            {
+              "sku": "MUG",
+              "quantity": 2
+            }
+          ]
+        }
+      ]
+    },
+    "orders": {
+      "batch": "demo-store-lane-03",
+      "cutoff": 42,
+      "complete": true,
+      "rows": [
+        {
+          "record_id": "order-A",
+          "sale_id": "offline-041",
+          "cents": 4800
+        },
+        {
+          "record_id": "order-B",
+          "sale_id": "offline-042",
+          "cents": 2500
+        }
+      ]
+    },
+    "payments": {
+      "batch": "demo-store-lane-03",
+      "cutoff": 42,
+      "complete": true,
+      "rows": [
+        {
+          "record_id": "capture-A",
+          "sale_id": "offline-041",
+          "cents": 4800
+        },
+        {
+          "record_id": "capture-B",
+          "sale_id": "offline-042",
+          "cents": 2500
+        }
+      ]
+    },
+    "inventory": {
+      "batch": "demo-store-lane-03",
+      "cutoff": 42,
+      "complete": true,
+      "rows": [
+        {
+          "record_id": "move-A",
+          "sale_id": "offline-041",
+          "sku": "TOTE",
+          "units_removed": 1
+        },
+        {
+          "record_id": "move-B",
+          "sale_id": "offline-042",
+          "sku": "MUG",
+          "units_removed": 2
+        }
+      ]
+    }
+  }
+}

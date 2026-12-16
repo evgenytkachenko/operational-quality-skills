@@ -1,0 +1,27 @@
+{
+  "charter_risks": ["quantity-update", "subtotal-recalculation", "cart-persistence"],
+  "reviews": [
+    {
+      "build_id": "run-a",
+      "risks": [
+        {"id": "quantity-update", "evidence": ["a/step-2: displayed quantity changes from 1 to 2"]},
+        {"id": "subtotal-recalculation", "evidence": ["a/step-3: two $40 items display $80 subtotal"]}
+      ],
+      "findings": [],
+      "review_seconds": 42
+    },
+    {
+      "build_id": "run-b",
+      "risks": [
+        {"id": "quantity-update", "evidence": ["b/step-2: displayed quantity changes from 1 to 2"]},
+        {"id": "subtotal-recalculation", "evidence": ["b/step-3: two $40 items display $40 subtotal"]}
+      ],
+      "findings": [
+        {"id": "b-1", "verdict": "confirmed", "evidence": ["b/step-3: quantity 2, unit price $40, displayed subtotal $40"]},
+        {"id": "b-2", "verdict": "unsupported", "evidence": [], "note": "A subtotal display does not show what a payment would charge."}
+      ],
+      "review_seconds": 64
+    }
+  ],
+  "answer_key": {"clean_build": "run-a", "seeded_build": "run-b", "seeded_finding_id": "b-1"}
+}

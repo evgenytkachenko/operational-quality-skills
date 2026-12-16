@@ -1,0 +1,37 @@
+{
+  "complete": true,
+  "approvals": [
+    {
+      "store": "s1",
+      "register": "r1",
+      "sale": "sale-test",
+      "line": "line-1",
+      "sku": "shoe-test",
+      "quantity": 1,
+      "currency": "USD",
+      "old_unit_price": 9000,
+      "new_unit_price": 7000,
+      "id": "approval-1",
+      "seq": 2,
+      "last_valid_seq": 5,
+      "decision": "approved",
+      "approver_allowed": true
+    }
+  ],
+  "overrides": [
+    {
+      "store": "s1",
+      "register": "r1",
+      "sale": "sale-test",
+      "line": "line-1",
+      "sku": "shoe-test",
+      "quantity": 1,
+      "currency": "USD",
+      "old_unit_price": 9000,
+      "new_unit_price": 7000,
+      "id": "override-1",
+      "seq": 3,
+      "approval_id": "approval-1"
+    }
+  ]
+}

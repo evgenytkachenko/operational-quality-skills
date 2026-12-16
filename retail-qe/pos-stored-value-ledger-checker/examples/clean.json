@@ -1,0 +1,6 @@
+{"complete":true,"currency":"USD","opening_balance":0,"closing_balance":3500,"postings":[
+  {"id":"load-1","kind":"load","amount":5000,"balance_after":5000},
+  {"id":"redeem-1","kind":"redeem","amount":3000,"balance_after":2000},
+  {"id":"reverse-1","kind":"reverse","original_id":"redeem-1","amount":1000,"balance_after":3000},
+  {"id":"reverse-2","kind":"reverse","original_id":"redeem-1","amount":500,"balance_after":3500}
+]}

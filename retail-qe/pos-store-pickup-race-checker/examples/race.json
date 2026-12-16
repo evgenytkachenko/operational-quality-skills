@@ -1,0 +1,54 @@
+{
+  "complete": true,
+  "reserved": 2,
+  "commands": [
+    {
+      "seq": 1,
+      "id": "P1",
+      "action": "pickup",
+      "qty": 1,
+      "result": "applied"
+    },
+    {
+      "seq": 2,
+      "id": "C1",
+      "action": "cancel",
+      "qty": 1,
+      "result": "applied"
+    },
+    {
+      "seq": 3,
+      "id": "P1",
+      "action": "pickup",
+      "qty": 1,
+      "result": "replay"
+    },
+    {
+      "seq": 4,
+      "id": "P2",
+      "action": "pickup",
+      "qty": 1,
+      "result": "applied"
+    }
+  ],
+  "effects": [
+    {
+      "effect_id": "E1",
+      "id": "P1",
+      "kind": "handoff",
+      "qty": 1
+    },
+    {
+      "effect_id": "E2",
+      "id": "C1",
+      "kind": "release",
+      "qty": 1
+    },
+    {
+      "effect_id": "E3",
+      "id": "P2",
+      "kind": "handoff",
+      "qty": 1
+    }
+  ]
+}
